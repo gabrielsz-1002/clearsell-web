@@ -83,7 +83,7 @@
       ]
     },
     recovery: {
-      clientName: 'Martín G. · Carrito Tiendanube',
+      clientName: 'Martín G. · Carrito Web',
       channel: 'WhatsApp Cloud',
       status: '⚡ Motor Anti-Fuga · Renovador Hora 22',
       metric: '🔁 Recuperación automática de carrito + Extensión gratuita de ventana Meta',
@@ -167,7 +167,7 @@
 
   renderScenario('retail');
 
-  // 4. Pestañas de Módulos (estilo Clientify)
+  // 4. Pestañas de Módulos
   const moduleBtns = document.querySelectorAll('.module-tab-btn');
   const modulePanels = document.querySelectorAll('.module-panel');
 
@@ -225,7 +225,7 @@
   }
 
   function buildMessage(vals) {
-    let text = `Hola! Soy ${vals.name} de ${vals.company}. Quiero coordinar una demo de ClearSell.\n`;
+    let text = `Hola! Soy ${vals.name} de ${vals.company}. Quiero coordinar una demo de ClearSell AI.\n`;
     text += `• Canal principal: ${vals.channel}\n`;
     text += `• Consultas mensuales: ${vals.volume}`;
     if (vals.notes) text += `\n• Objetivo principal: ${vals.notes}`;
@@ -253,7 +253,7 @@
       const vals = getFormValues();
       if (!validateForm(vals)) return;
 
-      const subject = encodeURIComponent(`Solicitud de Demo ClearSell — ${vals.company}`);
+      const subject = encodeURIComponent(`Solicitud de Demo ClearSell AI — ${vals.company}`);
       const body = encodeURIComponent(buildMessage(vals));
       window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
 
